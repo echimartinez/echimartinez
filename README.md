@@ -1,6 +1,6 @@
 # Hi, I'm Ezequiel Martinez 👋
 
-### Data Analyst & Automation Developer at Accenture | MercadoLibre
+### Data Analyst & Automation Developer at Accenture
 
 I work daily building ETL pipelines and automated workflows that replace manual processes, reducing tasks that previously took hours to seconds. I have direct contact with clients and develop reports and metrics that support strategic decision-making.
 
